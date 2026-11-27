@@ -1,4 +1,3 @@
-
 ---
 project_outline: "[[00-project/01-project-outline]]"
 ---
